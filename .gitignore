@@ -1,0 +1,7 @@
+gesture_env/
+dataset/
+model/
+__pycache__/
+*.pyc
+mediapipe_gesture_control.py
+mediapipe_test.py
